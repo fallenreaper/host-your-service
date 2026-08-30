@@ -44,3 +44,9 @@ yarn-error.log*
 
 # idea files
 .idea
+
+env.local
+.terraform
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
