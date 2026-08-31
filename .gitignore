@@ -46,7 +46,12 @@ yarn-error.log*
 .idea
 
 env.local
+
+# Terraform Related
 .terraform
 .terraform.lock.hcl
 terraform.tfstate
 terraform.tfstate.backup
+
+# Alliance Auth Related
+aa-docker

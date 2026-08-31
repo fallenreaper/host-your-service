@@ -1,29 +1,33 @@
-# Create T3 App
+# Host Your service
 
-This is a [T3 Stack](https://create.t3.gg/) project bootstrapped with `create-t3-app`.
+Software as a Service. This Application is set up as a means to stand up and Alliance Auth, an EveOnline Tool. The purpose is to create a website and means to manage hosting for Alliance Auth for customers to host on their own isolated Cloud Infrastructure. The goal is to provide a Low-Cost, Tier based system for Corporate and Alliance heads to hand off the Ecosystem of Alliance Auth to a hosted system. The costs will be predefined based on tiers.
 
-## What's next? How do I make an app with this?
+The hardest part about managing a Corp or an Alliance is the infrastructure it is hosted on. We want to provide the means to make this more of a Software as a Service through hosted solutions. That way, each Corporation is on equal footing for managing their members without relying on internal teams to manage infrastructure. Instead, this acts as a 1-stop shop for your technical team to handle resources and requirements.
 
-We try to keep this project as simple as possible, so you can start with just the scaffolding we set up for you, and add additional things later when they become necessary.
+## Goals
 
-If you are not familiar with the different technologies used in this project, please refer to the respective docs. If you still are in the wind, please join our [Discord](https://t3.gg/discord) and ask for help.
+I wish create a dynamic means to charge and provide isolated resources to customers to stand up and manage their own infrastructure.
 
-- [Next.js](https://nextjs.org)
-- [NextAuth.js](https://next-auth.js.org)
-- [Prisma](https://prisma.io)
-- [Drizzle](https://orm.drizzle.team)
-- [Tailwind CSS](https://tailwindcss.com)
-- [tRPC](https://trpc.io)
+- Each Customer will be provided an isolated system with its own database and frontend to enable isolation.
 
-## Learn More
+## Tasks
 
-To learn more about the [T3 Stack](https://create.t3.gg/), take a look at the following resources:
-
-- [Documentation](https://create.t3.gg/)
-- [Learn the T3 Stack](https://create.t3.gg/en/faq#what-learning-resources-are-currently-available) — Check out these awesome tutorials
-
-You can check out the [create-t3-app GitHub repository](https://github.com/t3-oss/create-t3-app) — your feedback and contributions are welcome!
-
-## How do I deploy this?
-
-Follow our deployment guides for [Vercel](https://create.t3.gg/en/deployment/vercel), [Netlify](https://create.t3.gg/en/deployment/netlify) and [Docker](https://create.t3.gg/en/deployment/docker) for more information.
+- [ ] Terraform to stand up Machines that match specs needed for tiers requested
+  - [ ] Set up Instance with Dynamic constraints
+  - [ ] Establish Log management with a retention period of 7 days.
+- [ ] Configuration of a Stood up Machine with Alliance Auth
+  - [ ] Stand Up Alliance Auth
+  - [ ] Manage configuration
+  - [ ] (optional) SSH
+  - [ ] (optional) Tailscale
+  - [ ] (optional) Grafana access
+- [ ] Ansible to manage system upgrading to keep systems up to Date
+  - [ ] Iterate through machines regularly to manage and ugprade packages
+- [ ] Web Application ( Full Stanck and Postgres )
+  - [ ] Set up accounts
+  - [ ] Stand up a system with configuration
+  - [ ] Payment mechanism
+  - [ ] Management Interface
+    - [ ] Adjust Tiers as well as observability.
+  - [ ] Posthog
+  - [ ] Sentry.IO
